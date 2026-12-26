@@ -1,0 +1,1 @@
+export default function Contact(){return <main className="container page"><div className="eyebrow">We are here to help</div><h1 className="page-title">Contact PixelMart</h1><p className="lead">For marketplace questions, creator support, or partnership enquiries, contact hello@pixelmart.example.</p></main>}
